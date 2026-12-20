@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Ahmad Hassan Shahzad
 
-<!--
-**ahsmughal786-alt/ahsmughal786-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web Developer** | React, Node.js, MongoDB, WordPress | BSCS '27 at Riphah International University, Lahore, Pakistan
 
-Here are some ideas to get you started:
+I build fast, responsive web apps and business websites. I work as a Web Developer intern at Hoboetech and as a part-time Software Developer at Growbiz Studio (USA, remote).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+**Front-end:** HTML5, CSS3, JavaScript, React.js, Tailwind CSS
+
+**Back-end and data:** Node.js, MongoDB, SQL
+
+**CMS:** WordPress
+
+**Languages:** JavaScript, C++, C#
+
+## Projects
+
+### Growbiz Studio
+
+Agency website built with React, Vite and Tailwind CSS. Live: https://www.growbizstudio.com/ | Code: https://github.com/ahsmughal786-alt/growbiz-studio
+
+### A.S Consultants
+
+Responsive corporate website for a consultancy. Live: https://asconsultant.info/
+
+### FCC Attendance Management System
+
+Installable, offline-first PWA for a coaching institute (HTML5, CSS3, JavaScript, Chart.js). Code: https://github.com/ahsmughal786-alt/Attendance-management-system
+
+### Luxury Construction and Interior Design Website
+
+Animated React and Tailwind site in a black and gold theme. Code: https://github.com/ahsmughal786-alt/luxury-construction-interior-website
+
+## Connect
+
+LinkedIn: https://www.linkedin.com/in/ahmad-hassan-shahzad-2a7909260/
