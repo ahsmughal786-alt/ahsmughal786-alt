@@ -22,7 +22,7 @@ Agency website built with React, Vite and Tailwind CSS. Live: https://www.growbi
 
 ### A.S Consultants
 
-Responsive corporate website for a consultancy. Live: https://asconsultant.info/
+Responsive corporate website for a consultancy. Live: https://asconsultant.info/ | Code: https://github.com/ahsmughal786-alt/as-consultants-website
 
 ### FCC Attendance Management System
 
