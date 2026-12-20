@@ -22,15 +22,15 @@ Agency website built with React, Vite and Tailwind CSS. Live: https://www.growbi
 
 ### A.S Consultants
 
-Responsive corporate website for a consultancy. Live: https://asconsultant.info/ | Code: https://github.com/ahsmughal786-alt/as-consultants-website
+Responsive corporate website for a consultancy. Live: https://asconsultant.info/ | Case study: https://github.com/ahsmughal786-alt/as-consultants-website
 
 ### FCC Attendance Management System
 
-Installable, offline-first PWA for a coaching institute (HTML5, CSS3, JavaScript, Chart.js). Code: https://github.com/ahsmughal786-alt/Attendance-management-system
+Installable, offline-first PWA for a coaching institute (HTML5, CSS3, JavaScript, Chart.js). Live: https://fcc-attendance-app.netlify.app/ | Code: https://github.com/ahsmughal786-alt/Attendance-management-system
 
 ### Luxury Construction and Interior Design Website
 
-Animated React and Tailwind site in a black and gold theme. Code: https://github.com/ahsmughal786-alt/luxury-construction-interior-website
+Animated React and Tailwind site in a black and gold theme. Live: https://real-estate-construction.netlify.app/
 
 ## Connect
 
